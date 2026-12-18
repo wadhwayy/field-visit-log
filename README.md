@@ -4,7 +4,7 @@ An offline-first mobile app for field agents who visit small shops all day in ar
 
 ## Demo
 
-- [Watch iPhone 16 Pro screen recording (MP4)](./demo/demo.mp4)
+- [Watch iPhone 16 Pro screen recording (MP4)](https://github.com/wadhwayy/field-visit-log/raw/main/demo/demo.mp4) ([view file](./demo/demo.mp4))
 
 ## Run with one command
 
